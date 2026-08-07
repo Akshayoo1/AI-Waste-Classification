@@ -1,0 +1,148 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef2f5;
+}
+
+.container {
+  width: 700px;
+  max-width: 90%;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.drop-zone {
+  display: block;
+  border: 3px dashed #4caf50;
+  border-radius: 12px;
+  padding: 40px;
+  cursor: pointer;
+  background: #f9fff9;
+  transition: 0.3s;
+}
+
+.drop-zone:hover {
+  background: #e8f5e9;
+  transform: scale(1.02);
+}
+
+.preview img {
+  width: 320px;
+  max-width: 100%;
+  border-radius: 12px;
+  margin-top: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #2e7d32;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+.result {
+  margin-top: 30px;
+  background: #e8f5e9;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.progress-container {
+  width: 100%;
+  height: 28px;
+  background: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 15px;
+}
+
+.progress-bar {
+  height: 100%;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  line-height: 28px;
+  transition: width 0.8s ease-in-out;
+}
+.history {
+  margin-top: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background: #2e7d32;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background: #f8f8f8;
+}
+.dashboard {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.left-panel {
+  flex: 2;
+}
+
+.right-panel {
+  flex: 1;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,.15);
+}
+
+.card h2 {
+  color: #2e7d32;
+}
+
+.card ul {
+  padding-left: 20px;
+}
+
+.card li {
+  margin: 10px 0;
+}
