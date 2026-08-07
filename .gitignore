@@ -19,3 +19,26 @@ backend/uploads/
 # OS
 Thumbs.db
 .DS_Store
+# Virtual Environment
+venv/
+
+# Node Modules
+node_modules/
+frontend/node_modules/
+
+# Uploads
+uploads/
+backend/uploads/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment
+.env
+model/
+
+# Large Files
+*.zip
+*.exe
